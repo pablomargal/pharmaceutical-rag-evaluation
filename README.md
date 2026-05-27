@@ -32,11 +32,8 @@ tfg-rag-farmaceutico/
 │   ├── raw/                    # [Ignorado en Git] Dataset original crudo de CIMA (>2GB)
 │   ├── processed/              # [Ignorado en Git] Dataset procesado y segmentado (>1GB)
 │   └── results/                # Resultados de evaluación en formato JSON y CSV
-│       └── evaluacion20/       # Resultados consolidados con las 20 métricas del test set
-├── docs/                       # Documentación adicional y cuadernos de análisis
+├── docs/                       # Documentación
 │   ├── pdfs/                   # Documentación oficial de APIs y marcos de evaluación de referencia
-│   ├── resumen_proyecto.ipynb  # Cuaderno interactivo con resumen de funcionalidades
-│   └── evaluacion_metricas_rag.ipynb # Visualización de métricas y correlaciones
 ├── src/                        # Código fuente del proyecto
 │   ├── config.py               # Configuración centralizada, SYSTEM_PROMPT e hiperparámetros
 │   ├── preprocess.py           # Script de limpieza HTML, filtrado de secciones y chunking
@@ -71,8 +68,8 @@ tfg-rag-farmaceutico/
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/tu_usuario/tfg-rag-farmaceutico.git
-   cd tfg-rag-farmaceutico
+   git clone https://github.com/pablomargal/pharmaceutical-rag-evaluation.git
+   cd pharmaceutical-rag-evaluation
    ```
 
 2. **Crear e inicializar el entorno virtual:**
