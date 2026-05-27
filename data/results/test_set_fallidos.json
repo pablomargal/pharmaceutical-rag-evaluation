@@ -1,0 +1,56 @@
+[
+  {
+    "pregunta": "¿Cuáles son los efectos adversos del alprazolam?",
+    "nombre_busqueda": "alprazolam cinfa 0,5",
+    "seccion_tipo": "Posibles efectos adversos",
+    "error": "medicamento no encontrado"
+  },
+  {
+    "pregunta": "¿Qué reacciones adversas produce el metronidazol?",
+    "nombre_busqueda": "metronidazol normon 500",
+    "seccion_tipo": "Posibles efectos adversos",
+    "error": "medicamento no encontrado"
+  },
+  {
+    "pregunta": "¿El alprazolam está contraindicado en pacientes con miastenia gravis?",
+    "nombre_busqueda": "alprazolam cinfa 0,5",
+    "seccion_tipo": "Qué necesita saber",
+    "error": "medicamento no encontrado"
+  },
+  {
+    "pregunta": "¿El metronidazol interactúa con el alcohol?",
+    "nombre_busqueda": "metronidazol normon 500",
+    "seccion_tipo": "Qué necesita saber",
+    "error": "medicamento no encontrado"
+  },
+  {
+    "pregunta": "¿Cómo se toma el alprazolam y con qué frecuencia?",
+    "nombre_busqueda": "alprazolam cinfa 0,5",
+    "seccion_tipo": "Cómo tomar",
+    "error": "medicamento no encontrado"
+  },
+  {
+    "pregunta": "¿Cuánto tiempo se debe tomar el metronidazol?",
+    "nombre_busqueda": "metronidazol normon 500",
+    "seccion_tipo": "Cómo tomar",
+    "error": "medicamento no encontrado"
+  },
+  {
+    "pregunta": "¿Para qué se utiliza el alprazolam?",
+    "nombre_busqueda": "alprazolam cinfa 0,5",
+    "seccion_tipo": "para qué se utiliza",
+    "error": "medicamento no encontrado"
+  },
+  {
+    "pregunta": "¿Qué componentes contiene el alprazolam?",
+    "nombre_busqueda": "alprazolam cinfa 0,5",
+    "seccion_tipo": "Contenido del envase",
+    "error": "medicamento no encontrado"
+  },
+  {
+    "pregunta": "¿Cuál es la composición del metronidazol comprimidos?",
+    "nombre_busqueda": "metronidazol normon 500",
+    "seccion_tipo": "Contenido del envase",
+    "error": "medicamento no encontrado"
+  }
+]

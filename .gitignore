@@ -1,0 +1,36 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+
+# Variables de entorno y claves API (CRÍTICO - SEGURIDAD)
+.env
+*.env
+
+# Datos de gran volumen (No subidos a GitHub por tamaño, >1GB)
+data/raw/
+data/processed/
+
+# Caché de compilación de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Checkpoints de Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Configuraciones de editores e IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs del sistema
+*.log

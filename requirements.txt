@@ -1,0 +1,36 @@
+# Core
+requests==2.32.5
+beautifulsoup4==4.14.3
+tqdm==4.67.1
+
+# LangChain ecosystem
+langchain==1.2.10
+langchain-core==1.2.11
+langchain-community==0.4.1
+langchain-text-splitters==1.1.0
+langchain-huggingface==1.2.0
+langchain-qdrant==1.1.0
+
+# LLM Providers
+langchain-google-genai==2.1.4
+langchain-ollama==1.0.1
+
+# Cross-Encoders / Re-Ranking (Variante RerankerRAG)
+sentence-transformers>=2.2.2.1
+
+# Hybrid Search BM25 (Variante HybridSearchRAG)
+rank-bm25>=0.2.2
+ollama==0.6.1
+
+# Vector DB
+qdrant-client==1.16.2
+
+# Embeddings
+huggingface_hub==1.4.1
+
+# Pandas (Manejo de dataframes y resultados)
+pandas>=2.0.0
+
+# Evaluación RAGAS
+datasets>=2.12.0
+ragas>=0.4.0

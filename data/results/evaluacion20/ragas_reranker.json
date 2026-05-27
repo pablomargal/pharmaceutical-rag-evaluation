@@ -1,0 +1,172 @@
+{
+  "timestamp": "20260317_144213",
+  "variante": "RerankerRAG",
+  "modelo_embedding": "paraphrase-multilingual-MiniLM-L12-v2",
+  "test_set_size": 20,
+  "faithfulness": 0.6426,
+  "answer_relevancy": 0.6991,
+  "citation_compliance": 1.0,
+  "latencia_media_ms": 26549.9,
+  "detalle": [
+    {
+      "pregunta": "¿Qué efectos adversos puede producir el ibuprofeno?",
+      "faithfulness": NaN,
+      "answer_relevancy": 0.9832,
+      "citation_ok": true,
+      "latencia_ms": 22649.8,
+      "respuesta_preview": "El ibuprofeno puede producir los siguientes efectos adversos:\n\n**Deje de tomar ibuprofeno y póngase en contacto con un médico inmediatamente si presenta alguno de los siguientes efectos adversos:**\n* ..."
+    },
+    {
+      "pregunta": "¿El lorazepam puede causar somnolencia y dependencia?",
+      "faithfulness": 0.3333,
+      "answer_relevancy": 0.9375,
+      "citation_ok": true,
+      "latencia_ms": 19049.4,
+      "respuesta_preview": "Sí, el lorazepam puede causar somnolencia.\n\nSegún el prospecto de **LORAZEPAM NORMON 1 MG COMPRIMIDOS EFG**, \"El uso de lorazepam en el tratamiento del insomnio puede producir somnolencia al día sigui..."
+    },
+    {
+      "pregunta": "¿Cuáles son los efectos secundarios de la fluoxetina?",
+      "faithfulness": NaN,
+      "answer_relevancy": 0.9641,
+      "citation_ok": true,
+      "latencia_ms": 25115.4,
+      "respuesta_preview": "Los efectos secundarios de la fluoxetina, según los prospectos oficiales cargados, se clasifican por su frecuencia:\n\n**Frecuentes (pueden afectar hasta 1 de cada 10 personas):**\n*   Falta de apetito, ..."
+    },
+    {
+      "pregunta": "¿Qué reacciones adversas puede provocar la azitromicina?",
+      "faithfulness": NaN,
+      "answer_relevancy": 0.9224,
+      "citation_ok": true,
+      "latencia_ms": 20981.8,
+      "respuesta_preview": "Al igual que todos los medicamentos, la azitromicina puede provocar efectos adversos, aunque no todas las personas los sufran. Si advierte alguno de los siguientes efectos adversos, debe dejar de toma..."
+    },
+    {
+      "pregunta": "¿Se puede tomar enalapril durante el embarazo?",
+      "faithfulness": 0.75,
+      "answer_relevancy": 0.9551,
+      "citation_ok": true,
+      "latencia_ms": 21829.3,
+      "respuesta_preview": "No se recomienda tomar enalapril durante el embarazo.\n\nNormalmente, su médico le aconsejará que deje de tomar enalapril antes de quedarse embarazada o tan pronto como sepa que está embarazada, y le ac..."
+    },
+    {
+      "pregunta": "¿El tramadol tiene interacciones con antidepresivos?",
+      "faithfulness": 0.9333,
+      "answer_relevancy": 0.9854,
+      "citation_ok": true,
+      "latencia_ms": 22193.2,
+      "respuesta_preview": "Sí, el tramadol puede interactuar con antidepresivos.\n\nSi sufre depresión y está tomando antidepresivos, algunos de estos pueden interactuar con el tramadol. Existe un débil riesgo de que experimente ..."
+    },
+    {
+      "pregunta": "¿El alprazolam está contraindicado en pacientes con miastenia gravis?",
+      "faithfulness": 0.3636,
+      "answer_relevancy": 0.9912,
+      "citation_ok": true,
+      "latencia_ms": 25307.0,
+      "respuesta_preview": "Sí, el alprazolam está contraindicado en pacientes con miastenia gravis.\n\nSegún los prospectos de Alprazolam Viatris (0,25 mg, 0,5 mg y 1 mg) y Alprazolam Aurovitas (0,25 mg y 1 mg), no se debe tomar ..."
+    },
+    {
+      "pregunta": "¿Con qué medicamentos interactúa la atorvastatina?",
+      "faithfulness": 0.8649,
+      "answer_relevancy": 0.8611,
+      "citation_ok": true,
+      "latencia_ms": 25949.0,
+      "respuesta_preview": "Según los prospectos oficiales cargados, la atorvastatina, como parte de los medicamentos combinados, puede interaccionar con los siguientes medicamentos:\n\nPara **Amlodipino/Atorvastatina Krka**, las ..."
+    },
+    {
+      "pregunta": "¿Cuál es la dosis de amoxicilina recomendada para adultos?",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_ok": true,
+      "latencia_ms": 24013.8,
+      "respuesta_preview": "No encuentro esa informacion en los prospectos oficiales cargados.\nInformacion proporcionada por los prospectos oficiales de:..."
+    },
+    {
+      "pregunta": "¿Cómo se debe tomar la metformina respecto a las comidas?",
+      "faithfulness": NaN,
+      "answer_relevancy": 0.6433,
+      "citation_ok": true,
+      "latencia_ms": 32125.2,
+      "respuesta_preview": "La metformina se debe tomar con las comidas o después de las mismas. Esto ayudará a evitar efectos adversos que afecten a la digestión.\n\nInformacion proporcionada por los prospectos oficiales de:\n* ME..."
+    },
+    {
+      "pregunta": "¿Cuántas veces al día se administra el ciprofloxacino?",
+      "faithfulness": 0.5,
+      "answer_relevancy": 0.0,
+      "citation_ok": true,
+      "latencia_ms": 27394.2,
+      "respuesta_preview": "No encuentro esa informacion en los prospectos oficiales cargados.\nInformacion proporcionada por los prospectos oficiales de:..."
+    },
+    {
+      "pregunta": "¿Cuál es la dosis inicial recomendada de sertralina para la depresión?",
+      "faithfulness": 0.5,
+      "answer_relevancy": 0.0,
+      "citation_ok": true,
+      "latencia_ms": 27260.8,
+      "respuesta_preview": "No encuentro esa informacion en los prospectos oficiales cargados.\nInformacion proporcionada por los prospectos oficiales de:..."
+    },
+    {
+      "pregunta": "¿Para qué enfermedad está indicado el omeprazol?",
+      "faithfulness": 0.76,
+      "answer_relevancy": 0.9462,
+      "citation_ok": true,
+      "latencia_ms": 27931.0,
+      "respuesta_preview": "El omeprazol está indicado para tratar las siguientes enfermedades en adultos:\n\n*   \"Enfermedad por reflujo gastroesofágico\" (ERGE), un trastorno en el que el ácido del estómago pasa al esófago, causa..."
+    },
+    {
+      "pregunta": "¿Para qué patologías cardiovasculares se usa el lisinopril?",
+      "faithfulness": 0.75,
+      "answer_relevancy": 0.9882,
+      "citation_ok": true,
+      "latencia_ms": 25053.9,
+      "respuesta_preview": "El lisinopril se puede emplear para el tratamiento de las siguientes patologías cardiovasculares:\n*   Presión arterial elevada (hipertensión).\n*   Insuficiencia cardiaca.\n*   Si se ha padecido un ataq..."
+    },
+    {
+      "pregunta": "¿Para qué está indicado el amlodipino?",
+      "faithfulness": 0.3125,
+      "answer_relevancy": 1.0,
+      "citation_ok": true,
+      "latencia_ms": 19795.6,
+      "respuesta_preview": "El amlodipino está indicado para tratar la tensión arterial alta (hipertensión) o un cierto tipo de dolor en el pecho llamado angina, a la que pertenece un tipo poco frecuente que es la angina de Prin..."
+    },
+    {
+      "pregunta": "¿Cómo se debe conservar el metronidazol?",
+      "faithfulness": 0.5,
+      "answer_relevancy": 0.0,
+      "citation_ok": true,
+      "latencia_ms": 30677.5,
+      "respuesta_preview": "No encuentro esa informacion en los prospectos oficiales cargados.\nInformacion proporcionada por los prospectos oficiales de:..."
+    },
+    {
+      "pregunta": "¿Cuáles son las condiciones de almacenamiento del captopril?",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_ok": true,
+      "latencia_ms": 29741.3,
+      "respuesta_preview": "No encuentro esa informacion en los prospectos oficiales cargados.\nInformacion proporcionada por los prospectos oficiales de:..."
+    },
+    {
+      "pregunta": "¿Qué contiene el diazepam además del principio activo?",
+      "faithfulness": NaN,
+      "answer_relevancy": 0.9277,
+      "citation_ok": true,
+      "latencia_ms": 39085.1,
+      "respuesta_preview": "Además del principio activo diazepam, los medicamentos contienen los siguientes componentes:\n\n*   **DIAZEPAM PENSA 2,5 MG COMPRIMIDOS**: lactosa monohidrato, almidón de maíz, estearato magnésico, hidr..."
+    },
+    {
+      "pregunta": "¿Cuáles son los excipientes del paracetamol?",
+      "faithfulness": 0.4286,
+      "answer_relevancy": 1.0,
+      "citation_ok": true,
+      "latencia_ms": 32777.5,
+      "respuesta_preview": "Los excipientes del paracetamol varían según el medicamento:\n\n*   **Paracetamol Pharmex 1 g polvo para solución oral**: Sílice coloidal anhidra, ácido cítrico anhidro, sacarina sódica, sacarosa, cicla..."
+    },
+    {
+      "pregunta": "¿Qué componentes contiene el alprazolam?",
+      "faithfulness": NaN,
+      "answer_relevancy": 0.8776,
+      "citation_ok": true,
+      "latencia_ms": 32066.7,
+      "respuesta_preview": "Los componentes del alprazolam varían según el fabricante y la presentación:\n\n**Para Alprazolam Pensa 0,25 mg comprimidos EFG:**\n*   El principio activo es alprazolam. Cada comprimido contiene 0,25 mg..."
+    }
+  ]
+}
